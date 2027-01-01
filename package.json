@@ -198,7 +198,7 @@
 		"@types/mocha": "^5.2.6",
 		"@types/node": "^10.17.34",
 		"@types/vscode": "^1.49.0",
-		"@vscode/test-electron": "^1.6.2",
+		"@vscode/test-electron": "^3.1.0",
 		"glob": "^7.2.0",
 		"mocha": "^9.1.3",
 		"ovsx": "^0.2.1",
